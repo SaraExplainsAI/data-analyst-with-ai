@@ -1,0 +1,23 @@
+I run GreenBox, a small online houseplant store. Prices are in USD.
+
+The database must answer these questions:
+- What is the revenue per month?
+- What is the revenue per country?
+- Which plant sells best?
+
+Here are 5 sample rows, with customer IDs and no names:
+order_id,order_date,customer_id,country,city,product,quantity,unit_price,order_total
+101,2026-03-04,C1,Germany,Berlin,Cactus Mini,1,15,45
+101,2026-03-04,C1,Germany,Berlin,Boston Fern,1,30,45
+102,2026-03-18,C2,Canada,Toronto,Boston Fern,1,30,30
+103,2026-04-07,C3,Japan,Osaka,Cactus Mini,4,15,60
+104,2026-04-22,C1,Germany,Berlin,White Orchid,1,25,25
+
+Design a relational database for this data.
+1) For each table, start with one sentence: "One row = one ...".
+2) Give the primary key, foreign keys, column types and rules (NOT NULL, CHECK).
+3) Store every fact only once. Store money as an exact decimal, not FLOAT.
+4) Store the price actually paid on each order line.
+5) Give CREATE TABLE statements, the sample data as INSERT statements, and test queries
+   that prove there are no duplicate keys, no broken links, and that March + April revenue is $160.
+Keep it simple: a beginner must understand every table.
