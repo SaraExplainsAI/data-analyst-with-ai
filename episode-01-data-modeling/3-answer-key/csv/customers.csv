@@ -1,0 +1,41 @@
+customer_id,customer_name,customer_email,country,city
+C1,Liam,liam.b@example.com,Germany,Berlin
+C2,Maya,maya.h@example.com,Japan,Osaka
+C3,Lily,lily.e@example.com,Germany,Hamburg
+C4,Olivia,olivia.d@example.com,Australia,Sydney
+C5,Sam,sam.t@example.com,Australia,Melbourne
+C6,Lucas,lucas.e@example.com,New Zealand,Auckland
+C7,Ben,ben.f@example.com,New Zealand,Auckland
+C8,Noah,noah.n@example.com,United States,Austin
+C9,Owen,owen.k@example.com,Germany,Berlin
+C10,Jack,jack.w@example.com,United States,Denver
+C11,Felix,felix.h@example.com,New Zealand,Auckland
+C12,Nora,nora.j@example.com,New Zealand,Auckland
+C13,Chloe,chloe.w@example.com,United Kingdom,Bristol
+C14,Mark,mark.b@example.com,New Zealand,Wellington
+C15,Ethan,ethan.n@example.com,Australia,Sydney
+C16,Alice,alice.a@example.com,Canada,Toronto
+C17,Isla,isla.s@example.com,Canada,Toronto
+C18,Kenji,kenji.a@example.com,United States,Boston
+C19,Zoe,zoe.n@example.com,United States,Austin
+C20,Ryan,ryan.c@example.com,United Kingdom,London
+C21,Leo,leo.g@example.com,New Zealand,Dunedin
+C22,Julia,julia.r@example.com,Australia,Melbourne
+C23,Finn,finn.r@example.com,New Zealand,Wellington
+C24,Ella,ella.b@example.com,United States,Boston
+C25,Ivy,ivy.d@example.com,Germany,Berlin
+C26,Olivia,olivia.g@example.com,Canada,Ottawa
+C27,Ruby,ruby.c@example.com,Australia,Sydney
+C28,Mia,mia.r@example.com,Australia,Melbourne
+C29,Noah,noah.j@example.com,New Zealand,Auckland
+C30,Grace,grace.k@example.com,United Kingdom,Bristol
+C31,Sofia,sofia.f@example.com,Australia,Melbourne
+C32,Dylan,dylan.j@example.com,Canada,Ottawa
+C33,Theo,theo.p@example.com,New Zealand,Auckland
+C34,Ava,ava.g@example.com,Canada,Ottawa
+C35,Oscar,oscar.s@example.com,New Zealand,Auckland
+C36,Max,max.d@example.com,United Kingdom,London
+C37,Hana,hana.p@example.com,United States,Boston
+C38,Clara,clara.t@example.com,New Zealand,Wellington
+C39,Hugo,hugo.m@example.com,Ireland,Dublin
+C40,Eva,eva.m@example.com,New Zealand,Dunedin

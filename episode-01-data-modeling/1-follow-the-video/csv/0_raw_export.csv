@@ -1,0 +1,12 @@
+order_id,order_date,customer_name,country,city,product,quantity,unit_price,order_total
+101,2026-03-04,Anna,Germany,Berlin,Cactus Mini,1,15,45
+101,2026-03-04,Anna,Germany,Berlin,Boston Fern,1,30,45
+102,2026-03-18,Tom,Canada,Toronto,Boston Fern,1,30,30
+103,2026-04-07,Yuki,Japan,Osaka,Cactus Mini,4,15,60
+104,2026-04-22,Anna,Germany,Berlin,White Orchid,1,25,25
+105,2026-05-03,Lukas,Germany,Munich,Snake Plant,1,20,50
+105,2026-05-03,Lukas,Germany,Munich,Boston Fern,1,30,50
+106,2026-05-12,Tom,Canada,Toronto,Cactus Mini,2,15,30
+107,2026-05-20,Emma,Canada,Vancouver,White Orchid,1,25,25
+108,2026-05-27,Yuki,Japan,Osaka,Snake Plant,1,20,35
+108,2026-05-27,Yuki,Japan,Osaka,Cactus Mini,1,15,35
